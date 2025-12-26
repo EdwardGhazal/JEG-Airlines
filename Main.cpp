@@ -23,12 +23,12 @@ int main()
 	int flying = 0;
 
 	//First flight from Beirut to NYC
-	Country Turkey("Turkey", "8,000 years", "Ankara", "Turkish", { "Hagia Sophia", "Topkapi Palace", "Blue Mosque" }, "Döner Kebab", "12:00");
+	Country Turkey("Turkey", "9,000 years", "Ankara", "Turkish", { "Hagia Sophia", "Topkapi Palace", "Blue Mosque" }, "Dï¿½ner Kebab", "12:00");
 	Country Greece("Greece", "5,000 years", "Athens", "Greek", { "Acropolis of Athens", "Parthenon", "Ancient Olympia" }, "Moussaka", "13:00");
 	Country	Italy("Italy", "3,000 years", "Rome", "Italian", { "Colosseum", "Roman Forum", "Leaning Tower of Pisa" }, "Pizza", "15:00");
 	Country France("France", "1,000 years", "Paris", "French", { "Eiffel Tower", "Louvre Museum", "Notre-Dame Cathedral" }, "Croissant", "17:00");
 	Country UnitedKingdom("United Kingdom", "1,000 years", "London", "English", { "Big Ben", "Buckingham Palace", "Tower of London" }, "Fish and Chips", "19:00");
-	Country Iceland("Iceland", "20 million years", "Reykjavík", "Icelandic", { "Thingvellir National Park", "Blue Lagoon", "Jökulsárlón Glacier Lagoon" }, "Skyr", "21:00");
+	Country Iceland("Iceland", "20 million years", "Reykjavï¿½k", "Icelandic", { "Thingvellir National Park", "Blue Lagoon", "Jï¿½kulsï¿½rlï¿½n Glacier Lagoon" }, "Skyr", "21:00");
 	Country Greenland("Greenland", "4 billion years", "Nuuk", "Greenlandic and Danish", { "Ilulissat Icefjord", "Qaqortoq", "Nuuk Cathedral" }, "Dried Fish", "23:00");
 	Country Canada("Canada", "4.5 billion years", "Ottawa", "English and French", { "Niagara Falls", "CN Tower", "Rocky Mountains" }, "Poutine", "1:00");
 	Country UnitedStates("United States", "250 years", "Washington, D.C.", "English", { "Statue of Liberty", "Golden Gate Bridge", "Grand Canyon" }, "Burger", "4:00");
@@ -38,7 +38,7 @@ int main()
 	Flight Flight1(1, "Beirut Rafic Hariri International Airport (BEY)", "John F. Kennedy International Airport (JFK)", "", "29/11/2024", "30/11/2024", 10, 4, Trajectory, 29, 250);
 
 	//Second flight
-	Country Turkey2("Turkey", "8,000 years", "Ankara", "Turkish", { "Hagia Sophia", "Topkapi Palace", "Blue Mosque" }, "Döner Kebab", "1:00");
+	Country Turkey2("Turkey", "8,000 years", "Ankara", "Turkish", { "Hagia Sophia", "Topkapi Palace", "Blue Mosque" }, "Dï¿½ner Kebab", "1:00");
 	Country Russia("Russia", "1,000 years", "Moscow", "Russian", { "Red Square", "St. Basil's Cathedral, Kremlin" }, "Borsch", "5:00");
 	Country Mongolia("Mongolia", "2,000 years", "Ulaanbaatar", "Mongolian", { "Gorkhi-Terelj National Park", "Khustain Nuruu National Park" }, "Buuz", "8:00");
 	Country China("China", "5,000 years", "Beijing", "Mandarin Chinese", { "Great Wall of China", "Forbidden City, Temple of Heaven" }, "Peking Duck", "11:00");
@@ -49,7 +49,7 @@ int main()
 	Flight Flight2(2, "Beirut Rafic Hariri International Airport (BEY)", "Haneda Airport(HND)", "", "03/12/2024", "04/12/2024", 23, 19, Trajectory2, 3, 250);
 
 	//Third Flight
-	Country Turkey3("Turkey", "8,000 years", "Ankara", "Turkish", { "Hagia Sophia", "Topkapi Palace", "Blue Mosque" }, "Döner Kebab", "3:00");
+	Country Turkey3("Turkey", "8,000 years", "Ankara", "Turkish", { "Hagia Sophia", "Topkapi Palace", "Blue Mosque" }, "Dï¿½ner Kebab", "3:00");
 	Country SaudiArabia("Saudi Arabia", "3,000 years", "Riyadh", "Arabic", { "Masjid al-Haram, Masjid al-Nabawi, Al-Ula Old Town" }, "Kabsa", "7:00");
 	Country UnitedArabEmirate("United Arab Emirates", "200 years", "Abu Dhabi", "Arabic", { "Burj Khalifa, Sheikh Zayed Grand Mosque, Louvre Abu Dhabi" }, "Machboos", "10:00");
 	Country India("India", "5,000 years", "New Delhi", "Hindi", { "Taj Mahal, Red Fort, Hawa Mahal" }, "Butter Chicken", "13:00");
